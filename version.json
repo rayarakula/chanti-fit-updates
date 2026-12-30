@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "3.3",
-  "notes": "New bottom bar, a Settings page, light theme and daily goals for calories and protein.",
-  "apk": "https://raw.githubusercontent.com/rayarakula/chanti-fit-updates/main/fit-mode-3.3.apk",
+  "versionCode": 7,
+  "versionName": "3.4",
+  "notes": "Cleaner look: only the app name inside the app.",
+  "apk": "https://github.com/rayarakula/chanti-fit-updates/releases/download/../../raw/main/fit-mode-3.4.apk",
   "message": {
-    "id": "3.3",
-    "title": "Fit Mode 3.3 is ready",
-    "text": "New bottom bar, a Settings page, light theme and daily goals.\n\nTo update, open this page in Chrome and tap Download:\n\ngithub.com/rayarakula/chanti-fit-updates\n\nDo not uninstall the old app. Your data stays safe in your account.",
-    "before": 6
+    "id": "3.4",
+    "title": "Fit Mode 3.4 is ready",
+    "text": "Cleaner look: only the app name inside the app.\n\nTo update, open this page in Chrome and tap Download:\n\ngithub.com/rayarakula/chanti-fit-updates\n\nDo not uninstall the old app. Your data stays safe in your account.",
+    "before": 7
   }
 }
