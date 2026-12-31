@@ -1,10 +1,12 @@
-# Fit Mode by Chanti
+# Chanti Fit Mode
 
-## [Download Fit Mode 3.5](https://raw.githubusercontent.com/rayarakula/chanti-fit-updates/main/fit-mode-3.5.apk)
+## [Download Chanti Fit Mode 3.6](https://raw.githubusercontent.com/rayarakula/chanti-fit-updates/main/fit-mode-3.6.apk)
 
 1. Tap the link above to download, then open the file and tap Install or Update.
 2. The first time, the phone asks to allow installing apps from your browser. Allow it.
-3. Already have Fit Mode? Do not uninstall it. Install over it; your data stays safe in your account.
+3. Already have the app? Do not uninstall it. Install over it; your data stays safe in your account.
+
+New in 3.6: new name Chanti Fit Mode, exercise videos inside the app, and sets of the same workout kept together with edit and delete.
 
 New in 3.5: your Google profile picture in Settings.
 
