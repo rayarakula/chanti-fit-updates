@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "3.6",
-  "notes": "New name: Chanti Fit Mode. Tap an exercise to watch its video. New workouts appear without an update.",
-  "apk": "https://github.com/rayarakula/chanti-fit-updates/releases/download/../../raw/main/fit-mode-3.6.apk",
+  "versionCode": 10,
+  "versionName": "3.7",
+  "notes": "Workouts grouped by body part, photos kept in your own Google Drive, reminders for tomorrow and motivating quotes.",
+  "apk": "https://github.com/rayarakula/chanti-fit-updates/releases/download/../../raw/main/fit-mode-3.7.apk",
   "message": {
-    "id": "3.6",
-    "title": "Chanti Fit Mode 3.6 is ready",
-    "text": "New name: Chanti Fit Mode. Tap an exercise to watch its video. New workouts appear without an update.\n\nTo update, open this page in Chrome and tap Download:\n\ngithub.com/rayarakula/chanti-fit-updates\n\nDo not uninstall the old app. Your data stays safe in your account.",
+    "id": "3.7",
+    "title": "Chanti Fit Mode 3.7 is ready",
+    "text": "Workouts grouped by body part, photos kept in your own Google Drive, reminders for tomorrow and motivating quotes.\n\nTo update, open this page in Chrome and tap Download:\n\ngithub.com/rayarakula/chanti-fit-updates\n\nDo not uninstall the old app. Your data stays safe in your account.",
     "before": 7
   }
 }
