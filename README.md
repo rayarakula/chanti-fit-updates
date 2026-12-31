@@ -1,10 +1,12 @@
 # Chanti Fit Mode
 
-## [Download Chanti Fit Mode 3.7](https://raw.githubusercontent.com/rayarakula/chanti-fit-updates/main/fit-mode-3.7.apk)
+## [Download Chanti Fit Mode 3.8](https://raw.githubusercontent.com/rayarakula/chanti-fit-updates/main/fit-mode-3.8.apk)
 
 1. Tap the link above to download, then open the file and tap Install or Update.
 2. The first time, the phone asks to allow installing apps from your browser. Allow it.
 3. Already have the app? Do not uninstall it. Install over it; your data stays safe in your account.
+
+New in 3.8: plan workouts for any day of the week in Reminders, and leave rest days empty.
 
 New in 3.7: workouts grouped by body part, photos kept in your own Google Drive, reminders for tomorrow's workouts, and motivating quotes.
 
