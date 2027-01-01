@@ -1,10 +1,12 @@
 # Chanti Fit Mode
 
-## [Download Chanti Fit Mode 3.9](https://raw.githubusercontent.com/rayarakula/chanti-fit-updates/main/fit-mode-3.9.apk)
+## [Download Chanti Fit Mode 3.10](https://raw.githubusercontent.com/rayarakula/chanti-fit-updates/main/fit-mode-3.10.apk)
 
 1. Tap the link above to download, then open the file and tap Install or Update.
 2. The first time, the phone asks to allow installing apps from your browser. Allow it.
 3. Already have the app? Do not uninstall it. Install over it; your data stays safe in your account.
+
+Version 3.10. Watch 7 animated Triceps demos. Screen updates now arrive automatically, with the last verified layout available offline.
 
 Version 3.9 adds an animated Happy New Year 2027 card above Workout Plans.
 

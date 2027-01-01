@@ -1,12 +1,12 @@
 {
-  "versionCode": 12,
-  "versionName": "3.9",
-  "notes": "Happy New Year 2027! Enjoy animated fireworks and confetti above Workout Plans.",
-  "apk": "https://github.com/rayarakula/chanti-fit-updates/releases/download/../../raw/main/fit-mode-3.9.apk",
+  "versionCode": 13,
+  "versionName": "3.10",
+  "notes": "Watch 7 animated Triceps demos. Screen updates now arrive automatically, with the last verified layout available offline.",
+  "apk": "https://github.com/rayarakula/chanti-fit-updates/releases/download/../../raw/main/fit-mode-3.10.apk",
   "message": {
-    "id": "3.9",
-    "title": "Chanti Fit Mode 3.9 is ready",
-    "text": "Happy New Year 2027! Enjoy animated fireworks and confetti above Workout Plans.\n\nTo update, open this page in Chrome and tap Download:\n\ngithub.com/rayarakula/chanti-fit-updates\n\nDo not uninstall the old app. Your data stays safe in your account.",
+    "id": "3.10",
+    "title": "Chanti Fit Mode 3.10 is ready",
+    "text": "Watch 7 animated Triceps demos. Screen updates now arrive automatically, with the last verified layout available offline.\n\nTo update, open this page in Chrome and tap Download:\n\ngithub.com/rayarakula/chanti-fit-updates\n\nDo not uninstall the old app. Your data stays safe in your account.",
     "before": 7
   }
 }
